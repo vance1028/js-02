@@ -45,7 +45,7 @@ type MaintenanceWindow struct {
 // Overlaps reports whether two time ranges share any instant. Touching edges
 // (one ends exactly when the other starts) are allowed.
 func (w MaintenanceWindow) Overlaps(other MaintenanceWindow) bool {
-	return !w.End.Before(other.Start) && !other.End.Before(w.Start)
+	return w.Start.Before(other.End) && other.Start.Before(w.End)
 }
 
 // IsActiveReservation reports whether the window currently blocks the calendar.
