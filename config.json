@@ -1,0 +1,14 @@
+{
+  "port": 48002,
+  "snapshot_path": "",
+  "worker_interval": "5s",
+  "restock_qty": 20,
+  "restock_lead_time": "5m",
+  "cabin_max_temp": 45.0,
+  "voltage_dev_pct": 0.005,
+  "sla": {
+    "critical": "30m",
+    "high": "2h",
+    "normal": "8h"
+  }
+}
